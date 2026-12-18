@@ -23,7 +23,7 @@ export function renderAdminPage(cfg: AdminPageConfig): string {
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <meta name="robots" content="noindex">
 <title>Storage 管理</title>
 <link rel="stylesheet" href="/admin.css">
